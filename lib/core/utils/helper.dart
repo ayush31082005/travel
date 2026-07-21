@@ -1,0 +1,11 @@
+import 'package:flutter/material.dart';
+
+class Helper {
+  Helper._();
+
+  static void showMessage(BuildContext context, String message) {
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(message), behavior: SnackBarBehavior.floating),
+    );
+  }
+}
